@@ -5,7 +5,7 @@ TODO
 
 ## Development Objectives
 
-- [ ] Retrieve movie data from The Movie Database (TMDB)
+- [X] Retrieve movie data from The Movie Database (TMDB)
 - [ ] Retrieve cast information for a movie
 - [ ] Experiment with cast-aware filtering 
 - [ ] Store movie data (learn PostgreSQL)
